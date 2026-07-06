@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de Inventario</title>
+    <script src="funciones.js"></script>
+    <link rel="stylesheet" href="estilo.css" />
+  </head>
+  <body>
+    <div class="contenedor">
+      <header>
+        <h1>Sistema de Inventario</h1>
+      </header>
+
+      <section class="estadisticas">
+        <article class="tarjeta">
+          <h2 id="totalProductos">0</h2>
+          <p>Total de Productos</p>
+        </article>
+        <article class="tarjeta">
+          <h2 id="stockBajo">0</h2>
+          <p>Stock Bajo</p>
+        </article>
+      </section>
+      <section>
+        <section id="secion2">
+          <section class="formulario">
+            <h2>Agregar Producto</h2>
+            <input type="text" id="codigo" placeholder="Código" />
+            <input
+              type="text"
+              id="producto"
+              placeholder="Nombre del producto"
+            />
+            <input type="text" id="categoria" placeholder="Categoría" />
+            <input type="number" id="cantidad" placeholder="Cantidad" />
+            <input type="number" id="precio" placeholder="Precio" />
+            <button onclick="agregarProducto()">Agregar Producto</button>
+          </section>
+
+          <section class="buscar">
+            <input type="text" id="buscar" placeholder="Buscar producto..." />
+            <button class="botonbuscar" onkeyup="buscarProducto()">
+              Buscar Producto
+            </button>
+          </section>
+        </section>
+        <section id="secion3">
+          <table>
+            <thead>
+              <tr>
+                <th>Código</th>
+                <th>Producto</th>
+                <th>Categoría</th>
+                <th>Cantidad</th>
+                <th>Precio</th>
+                <th>Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="tablaInventario"></tbody>
+          </table>
+        </section>
+      </section>
+    </div>
+  </body>
+</html>
